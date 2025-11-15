@@ -1,1 +1,1 @@
-# SEC-MODULE-4
+# java-module-4
